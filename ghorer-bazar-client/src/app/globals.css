@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --gb-primary: #f48721;
+  --gb-primary-hover: #dd7312;
+  --gb-secondary: #041f1e;
+  --gb-title: #222831;
+  --gb-paragraph: #252a34;
+  --gb-border: #e2e8f0;
+  --gb-success: #34be82;
+  --gb-alert: #ff1818;
+  --gb-warning: #f8b400;
+  --gb-offwhite: #f6f7f9;
+
+  --adm-brand: #f48721;
+  --adm-brand-soft: #fff4ea;
+  --adm-line: #e7eaf0;
+  --adm-ink: #0f172a;
+  --adm-muted: #64748b;
+  --adm-bg: #f6f7fb;
+  --adm-card: #ffffff;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-open-sans), 'Open Sans', system-ui, -apple-system, sans-serif;
+    color: var(--gb-title);
+    background-color: #ffffff;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom sleek scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* CMS Rich content styling */
+.gb-prose h1 { font-size: 1.75rem; font-weight: 700; color: #041f1e; margin: 1.25rem 0 0.75rem; }
+.gb-prose h2 { font-size: 1.35rem; font-weight: 700; color: #041f1e; margin: 1.25rem 0 0.6rem; }
+.gb-prose h3 { font-size: 1.1rem; font-weight: 700; color: #222831; margin: 1rem 0 0.5rem; }
+.gb-prose p { margin-bottom: 0.85rem; line-height: 1.75; color: #334155; font-size: 0.95rem; }
+.gb-prose ul { list-style-type: disc; padding-left: 1.5rem; margin-bottom: 1rem; }
+.gb-prose ol { list-style-type: decimal; padding-left: 1.5rem; margin-bottom: 1rem; }
+.gb-prose li { margin-bottom: 0.45rem; line-height: 1.7; color: #334155; font-size: 0.95rem; }
+
+/* Print Invoice A4 clean layout */
+@media print {
+  .no-print { display: none !important; }
+  body { background: #ffffff !important; }
+  .invoice-sheet { box-shadow: none !important; border: none !important; margin: 0 !important; padding: 0 !important; max-width: 100% !important; }
+}

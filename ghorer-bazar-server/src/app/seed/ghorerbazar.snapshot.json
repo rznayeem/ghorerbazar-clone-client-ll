@@ -1,0 +1,2662 @@
+{
+  "brand": {
+    "name": "Ghorer Bazar",
+    "tagline": "Safe, Healthy & Organic Food Products Across Bangladesh",
+    "logo": "/media/company_logo_qJaKf1768887846.png",
+    "phone": "+8809642922922",
+    "hotline": "09642-922922",
+    "whatsapp": "8801321208940",
+    "email": "contact@ghorerbazar.com",
+    "address": "Rampura, Dhaka, Bangladesh",
+    "copyright": "Copyright © 2026 GhorerBazar",
+    "description": "Ghorer Bazar is an e-commerce platform dedicated to providing safe and reliable food to every home.",
+    "facebook": "https://www.facebook.com/Ghorerbazarbd.comm",
+    "instagram": "https://www.instagram.com/ghorerbazar.com.bd",
+    "twitter": "https://x.com",
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.ghorerbazar.official",
+    "appStore": "https://apps.apple.com/app/ghorer-bazar/id6764511612"
+  },
+  "heroSlides": [
+    {
+      "href": "/collections/oil-ghee?subcategory=169&max_price=12500",
+      "desktopImage": "/media/banner_5YSzm1796229893-light-1000x400.jpg",
+      "mobileImage": "/media/banner_2t2KL1796448367-light-1000x560.png"
+    },
+    {
+      "href": "/collections/gurr",
+      "desktopImage": "/media/banner_0WMzX1796129559-dark-1000x400.png",
+      "mobileImage": "/media/banner_jEEOx1796129559-dark-500x280.png"
+    },
+    {
+      "href": "/",
+      "desktopImage": "/media/banner_mM4zY1791177103-light-1000x400.jpg",
+      "mobileImage": "/media/banner_CMSdo1791180033-light-500x279.jpg"
+    }
+  ],
+  "heroSideBanners": [
+    {
+      "href": "/collections/gurr",
+      "image": "/media/banner_eKD4Z1796835161-1600x1326.jpg"
+    }
+  ],
+  "featuredCategories": [
+    {
+      "name": "Oil & Ghee",
+      "slug": "oil-ghee",
+      "href": "/collections/oil-ghee",
+      "image": "/media/category_images_Zf99g1774766372.png"
+    },
+    {
+      "name": "Organic",
+      "slug": "organic-5",
+      "href": "/collections/organic-5",
+      "image": "/media/category_images_HJOrw1774766749.png"
+    },
+    {
+      "name": "Gurr",
+      "slug": "gurr",
+      "href": "/collections/gurr",
+      "image": "/media/category_images_i1dSW1796879666.jpeg"
+    },
+    {
+      "name": "Honey",
+      "slug": "honey-2",
+      "href": "/collections/honey-2",
+      "image": "/media/category_images_KbWCe1774766391.png"
+    },
+    {
+      "name": "Dates",
+      "slug": "dates",
+      "href": "/collections/dates",
+      "image": "/media/category_images_wgCR01774766402.png"
+    },
+    {
+      "name": "Spices",
+      "slug": "spices",
+      "href": "/collections/spices",
+      "image": "/media/category_images_hXyU71774766413.png"
+    },
+    {
+      "name": "Nuts & Seeds",
+      "slug": "nuts-seeds",
+      "href": "/collections/nuts-seeds",
+      "image": "/media/category_images_5u39t1774766425.png"
+    },
+    {
+      "name": "Beverage",
+      "slug": "beverage",
+      "href": "/collections/beverage",
+      "image": "/media/category_images_AZG2N1774766442.png"
+    },
+    {
+      "name": "Rice",
+      "slug": "rice",
+      "href": "/collections/rice",
+      "image": "/media/category_images_Emr6I1774766667.png"
+    },
+    {
+      "name": "Flours & Lentils",
+      "slug": "flours-lentils",
+      "href": "/collections/flours-lentils",
+      "image": "/media/category_images_Lo11M1774766468.png"
+    },
+    {
+      "name": "Functional Food",
+      "slug": "functional-food",
+      "href": "/collections/functional-food",
+      "image": "/media/category_images_JxBh61774766494.png"
+    }
+  ],
+  "brands": [
+    {
+      "name": "Ghorer Bazar",
+      "slug": "ghorerbazar",
+      "href": "/brand/ghorerbazar",
+      "logo": "/media/brand_images_7hNKq1768887947.png"
+    },
+    {
+      "name": "Honeyraj",
+      "slug": "glarvest",
+      "href": "/brand/glarvest",
+      "logo": "/media/brand_images_RNTIU1763611802.png"
+    },
+    {
+      "name": "Glarvest",
+      "slug": "khejuri",
+      "href": "/brand/khejuri",
+      "logo": "/media/brand_images_8Gpl21757919440.png"
+    },
+    {
+      "name": "Karkuma",
+      "slug": "Shosti food",
+      "href": "/brand/Shosti food",
+      "logo": "/media/brand_images_8matO1757919401.png"
+    },
+    {
+      "name": "Ceylon Organic",
+      "slug": "Honeyraj",
+      "href": "/brand/Honeyraj",
+      "logo": "/media/brand_images_lCfRt1759553456.png"
+    }
+  ],
+  "topSelling": [
+    {
+      "slug": "local-maghi-sarisha-oil-5-ltr",
+      "title": "local maghi sarisha oil 5 ltr",
+      "price": 1700,
+      "originalPrice": 1800,
+      "discountBadge": "Save\n                                            ৳100",
+      "badges": [
+        "Best Selling"
+      ],
+      "image": "/media/productImages_9Bxtb1796203465-light-1000x1000.jpeg",
+      "categorySlug": "oil-ghee"
+    },
+    {
+      "slug": "black-seed-honey-1kg",
+      "title": "black seed honey 1kg",
+      "price": 1550,
+      "originalPrice": 1600,
+      "discountBadge": "Save\n                                            ৳50",
+      "badges": [],
+      "image": "/media/productImages_AHjUO1796203291-light-1600x1600.jpeg",
+      "categorySlug": "oil-ghee"
+    },
+    {
+      "slug": "sundarban-honey",
+      "title": "sundarban honey",
+      "price": 2400,
+      "originalPrice": 2500,
+      "discountBadge": "Save\n                                            ৳100",
+      "badges": [],
+      "image": "/media/productImages_rw8X91796203326-light-1600x1600.jpeg",
+      "categorySlug": "oil-ghee"
+    },
+    {
+      "slug": "gawa-ghee-1kg",
+      "title": "gawa ghee 1kg",
+      "price": 1940,
+      "originalPrice": 1990,
+      "discountBadge": "Save\n                                            ৳50",
+      "badges": [
+        "Best Selling"
+      ],
+      "image": "/media/productImages_osjEl1796203399-light-1600x1600.jpeg",
+      "categorySlug": "oil-ghee"
+    }
+  ],
+  "sections": [
+    {
+      "key": "all-natural-honey",
+      "title": "All Natural Honey",
+      "viewAllHref": "/collections/honey-2",
+      "products": [
+        {
+          "slug": "black-seed-honey-500g",
+          "title": "Black Seed Honey 500g",
+          "price": 800,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_UaiPN1793514068-light-1000x1000.jpg",
+          "categorySlug": "honey-2"
+        },
+        {
+          "slug": "honey-nuts-800gm",
+          "title": "Honey Nuts 800gm",
+          "price": 1600,
+          "originalPrice": 1700,
+          "discountBadge": "Save 6%",
+          "badges": [
+            "Best Selling"
+          ],
+          "image": "/media/productImages_Fqj7H1796203207-light-1600x1600.jpeg",
+          "categorySlug": "honey-2"
+        },
+        {
+          "slug": "lichu-fuler-modhu-500-gm",
+          "title": "Lychee Flower Honey 500g",
+          "price": 700,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_TtgOl1767418640.jpg",
+          "categorySlug": "honey-2"
+        },
+        {
+          "slug": "honeyraj-mixed-flower-honey-with-honeycomb-500g",
+          "title": "Honey with comb 500g",
+          "price": 1000,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_0ldaX1767531519.jpg",
+          "categorySlug": "honey-2"
+        },
+        {
+          "slug": "sundarban-honey",
+          "title": "Sundarban Honey 1kg",
+          "price": 2400,
+          "originalPrice": 2500,
+          "discountBadge": "Save 4%",
+          "badges": [],
+          "image": "/media/productImages_rw8X91796203326-light-1600x1600.jpeg",
+          "categorySlug": "honey-2"
+        },
+        {
+          "slug": "sundarban-honey-15g-x-24-pcs-box",
+          "title": "Sundarban Honey 15g X 24 pcs (BOX)",
+          "price": 768,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [
+            "New Arrival"
+          ],
+          "image": "/media/productImages_xtAP01776075952.png",
+          "categorySlug": "honey-2"
+        },
+        {
+          "slug": "lychee-flower-honey-15g-x-24-pcs-box",
+          "title": "Lychee Flower Honey 15g X 24 pcs (BOX)",
+          "price": 432,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [
+            "New Arrival"
+          ],
+          "image": "/media/productImages_UxodJ1776075897.png",
+          "categorySlug": "honey-2"
+        },
+        {
+          "slug": "sundarban-honey-8g-x-24-pcs-box",
+          "title": "Sundarban Honey 8g X 24 pcs (BOX)",
+          "price": 432,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [
+            "New Arrival"
+          ],
+          "image": "/media/productImages_omV471776075964.png",
+          "categorySlug": "honey-2"
+        },
+        {
+          "slug": "lychee-flower-honey-8g-x-24-pcs-box",
+          "title": "Lychee Flower Honey 8g X 24 pcs (BOX)",
+          "price": 240,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [
+            "New Arrival"
+          ],
+          "image": "/media/productImages_tpOaP1776075938.png",
+          "categorySlug": "honey-2"
+        },
+        {
+          "slug": "lichu-flower-honey-1kg",
+          "title": "Lychee Flower Honey 1kg",
+          "price": 1400,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "https://cdn.ghorerbazar.com/productImages/nlewP1793514187-light-1000x1000.jpg",
+          "categorySlug": "honey-2"
+        }
+      ]
+    },
+    {
+      "key": "premium-dates",
+      "title": "Premium Dates",
+      "viewAllHref": "/collections/dates",
+      "products": [
+        {
+          "slug": "ajwa-premium-fresh-dates-1kg",
+          "title": "Ajwa Premium Fresh Dates 1kg",
+          "price": 1900,
+          "originalPrice": 2200,
+          "discountBadge": "Save 14%",
+          "badges": [],
+          "image": "/media/productImages_EjdDO1796203579-light-1600x1600.jpeg",
+          "categorySlug": "dates"
+        },
+        {
+          "slug": "egyptian-medjool-dates-1kg-jumbo",
+          "title": "Egyptian Medjool (Jumbo) 1kg",
+          "price": 2500,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_c7t881795236614-light-1000x1000.jpg",
+          "categorySlug": "dates"
+        },
+        {
+          "slug": "safawikalmi-dates-a-grade-1kg",
+          "title": "Safawi/kalmi Dates (A Grade) 1kg",
+          "price": 1300,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_IyJYh1776762485.jpg",
+          "categorySlug": "dates"
+        },
+        {
+          "slug": "ajwa-premium-fresh-dates-500gm",
+          "title": "Ajwa Premium Fresh Dates 500gm",
+          "price": 1100,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_h3oQH1797741725-light-1000x1000.jpg",
+          "categorySlug": "dates"
+        },
+        {
+          "slug": "egyptian-medjool-large-1kg",
+          "title": "Egyptian Medjool Large 1kg",
+          "price": 2200,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_NbzU81795236605-light-1000x1000.jpg",
+          "categorySlug": "dates"
+        },
+        {
+          "slug": "ajwa-premium-dates-large-1kg",
+          "title": "Ajwa Premium Fresh Dates 1kg (Large)",
+          "price": 2200,
+          "originalPrice": 2500,
+          "discountBadge": "Save 12%",
+          "badges": [],
+          "image": "/media/productImages_iWT8z1796203572-light-1600x1600.jpeg",
+          "categorySlug": "dates"
+        },
+        {
+          "slug": "safawikalmi-dates-a-grade-500g",
+          "title": "Safawi/kalmi (A Grade) 500g",
+          "price": 700,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_lLEg51774852853.jpeg",
+          "categorySlug": "dates"
+        },
+        {
+          "slug": "ajwa-premium-dates-500g-large",
+          "title": "Ajwa Premium Fresh Dates 500g (Large)",
+          "price": 1250,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "https://cdn.ghorerbazar.com/productImages/Dlvpl1796560606-light-1000x1000.jpg",
+          "categorySlug": "dates"
+        },
+        {
+          "slug": "sukkari-mufattal-malaki-dates-1kg",
+          "title": "Sukkari Mufattal (Mixed Size) Dates 1kg",
+          "price": 1500,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "https://cdn.ghorerbazar.com/productImages/VpK6Q1776762386.jpg",
+          "categorySlug": "dates"
+        },
+        {
+          "slug": "sukkari-mufattal-malaki-dates-3kg",
+          "title": "Sukkari Mufattal (Mixed Size) Dates 3kg",
+          "price": 4000,
+          "originalPrice": 4500,
+          "discountBadge": "Save 11%",
+          "badges": [],
+          "image": "https://cdn.ghorerbazar.com/productImages/U54YH1796203482-light-1600x1600.jpeg",
+          "categorySlug": "dates"
+        }
+      ]
+    },
+    {
+      "key": "cooking-essentials",
+      "title": "Cooking Essentials",
+      "viewAllHref": "/collections/spices",
+      "products": [
+        {
+          "slug": "kala-bhuna-masala-500gm",
+          "title": "Kala Bhuna Masala-500gm",
+          "price": 1500,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [
+            "Offered Items"
+          ],
+          "image": "/media/productImages_5e9Vi1787487618-light-1000x1000.jpg",
+          "categorySlug": "spices"
+        },
+        {
+          "slug": "mashkalai-dal-1-kg",
+          "title": "Mashkalai Dal 1 Kg",
+          "price": 300,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_unBAY1767438328.jpg",
+          "categorySlug": "spices"
+        },
+        {
+          "slug": "kala-bhuna-masala-250gm",
+          "title": "Kala Bhuna Masala-250gm",
+          "price": 750,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [
+            "Offered Items"
+          ],
+          "image": "/media/productImages_ABLDV1787487602-light-1000x1000.jpg",
+          "categorySlug": "spices"
+        },
+        {
+          "slug": "cumin-jira-powder-500gm",
+          "title": "Cumin (Jira) Powder 500gm",
+          "price": 880,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_kGxNK1787487507-light-1000x1000.jpg",
+          "categorySlug": "spices"
+        },
+        {
+          "slug": "local-maghi-sarisha-oil-5-ltr",
+          "title": "Deshi Mustard Oil 5 liter",
+          "price": 1700,
+          "originalPrice": 1800,
+          "discountBadge": "Save 6%",
+          "badges": [
+            "Best Selling"
+          ],
+          "image": "/media/productImages_9Bxtb1796203465-light-1000x1000.jpeg",
+          "categorySlug": "spices"
+        },
+        {
+          "slug": "shahi-masala-combo",
+          "title": "Shahi Masala Combo",
+          "price": 1700,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_jmCvZ1797850365-light-1000x1000.jpg",
+          "categorySlug": "spices"
+        },
+        {
+          "slug": "masoor-dal-1kg",
+          "title": "Masoor Dal 1 Kg",
+          "price": 185,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_52i8w1789300726-light-1000x1000.jpg",
+          "categorySlug": "spices"
+        },
+        {
+          "slug": "gawa-ghee-1kg",
+          "title": "Gawa Ghee 1kg",
+          "price": 1940,
+          "originalPrice": 1990,
+          "discountBadge": "Save 3%",
+          "badges": [
+            "Best Selling"
+          ],
+          "image": "/media/productImages_osjEl1796203399-light-1600x1600.jpeg",
+          "categorySlug": "spices"
+        },
+        {
+          "slug": "lal-chal-5-kg",
+          "title": "Lal Chal 5 kg",
+          "price": 675,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_DA91S1777297562.jpg",
+          "categorySlug": "spices"
+        },
+        {
+          "slug": "panch-foron-50g",
+          "title": "Panch Foron 50g",
+          "price": 30,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "https://cdn.ghorerbazar.com/productImages/fn9f51778742184.png",
+          "categorySlug": "spices"
+        }
+      ]
+    },
+    {
+      "key": "organic-certified",
+      "title": "Organic Certified",
+      "viewAllHref": "/collections/organic-certified",
+      "products": [
+        {
+          "slug": "ashwagandha-powder-100g-usda-organic-certified",
+          "title": "Ashwagandha Powder 100g (USDA Organic Certified)",
+          "price": 600,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [
+            "New Arrival"
+          ],
+          "image": "/media/productImages_rubc61777091900.jpg",
+          "categorySlug": "organic-certified"
+        },
+        {
+          "slug": "glarvest-organic-extra-virgin-olive-oil-1000ml",
+          "title": "Glarvest Organic Extra Virgin Olive Oil 1000ml",
+          "price": 2700,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [
+            "New Arrival"
+          ],
+          "image": "/media/productImages_BZHUx1788773094-light-2000x2000.png",
+          "categorySlug": "organic-certified"
+        },
+        {
+          "slug": "ceylon-organic-coconut-milk-c-400ml",
+          "title": "Ceylon Organic Coconut Milk (C) 400ml",
+          "price": 350,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [
+            "New Arrival"
+          ],
+          "image": "/media/productImages_exdEw1789194925-light-1024x1024.jpeg",
+          "categorySlug": "organic-certified"
+        },
+        {
+          "slug": "ceylon-organic-coconut-vinegar-500ml",
+          "title": "Ceylon Organic Coconut Vinegar 500ml",
+          "price": 1065,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_GHKMJ1772862114.png",
+          "categorySlug": "organic-certified"
+        },
+        {
+          "slug": "ceylon-organic-coconut-sugar-sl-200g",
+          "title": "Ceylon Organic Coconut Sugar (Sl) 200g",
+          "price": 650,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_yEQlL1767517342.jpg",
+          "categorySlug": "organic-certified"
+        },
+        {
+          "slug": "discovery-organic-apple-cider-vinegar-250ml",
+          "title": "Discovery Organic Apple Cider Vinegar 250ml",
+          "price": 520,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_TTSB61772525925.png",
+          "categorySlug": "organic-certified"
+        },
+        {
+          "slug": "karkuma-organic-apple-cider-vinegar-480ml",
+          "title": "Karkuma Organic Apple Cider Vinegar (480ml)",
+          "price": 900,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_nzvWc1767505402.jpg",
+          "categorySlug": "organic-certified"
+        },
+        {
+          "slug": "discovery-organic-apple-cider-vinegar-1-litter",
+          "title": "Discovery Organic Apple Cider Vinegar 1 litter",
+          "price": 1395,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_NNucf1767440969.jpg",
+          "categorySlug": "organic-certified"
+        },
+        {
+          "slug": "discovery-organic-apple-cider-vinegar-500ml",
+          "title": "Discovery Organic Apple Cider Vinegar (500ml)",
+          "price": 795,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_6qLeh1767440861.jpg",
+          "categorySlug": "organic-certified"
+        },
+        {
+          "slug": "karkuma-immune-plus-120-capsule",
+          "title": "Karkuma Immune Plus (120 capsule)",
+          "price": 850,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_wY6RP1767439179.jpg",
+          "categorySlug": "organic-certified"
+        }
+      ]
+    },
+    {
+      "key": "just-for-you",
+      "title": "Just For You",
+      "viewAllHref": "/collections/offer-zone",
+      "products": [
+        {
+          "slug": "ajwa-premium-fresh-dates-1kg",
+          "title": "Ajwa Premium Fresh Dates 1kg",
+          "price": 1900,
+          "originalPrice": 2200,
+          "discountBadge": "Save 14%",
+          "badges": [],
+          "image": "/media/productImages_EjdDO1796203579-light-1600x1600.jpeg",
+          "categorySlug": "gurr"
+        },
+        {
+          "slug": "patali-gurr-2kg",
+          "title": "Patali Gurr 2kg",
+          "price": 1550,
+          "originalPrice": 1700,
+          "discountBadge": "Save 9%",
+          "badges": [
+            "PRE ORDER"
+          ],
+          "image": "/media/productImages_xA3NY1796793981-light-2000x2000.jpg",
+          "categorySlug": "gurr"
+        },
+        {
+          "slug": "cashew-nuts-medium-size-1kg",
+          "title": "Cashew Nuts Medium Size 1kg",
+          "price": 2000,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_xmShY1767096349.jpg",
+          "categorySlug": "gurr"
+        },
+        {
+          "slug": "black-seed-honey-500g",
+          "title": "Black Seed Honey 500g",
+          "price": 800,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_UaiPN1793514068-light-1000x1000.jpg",
+          "categorySlug": "gurr"
+        },
+        {
+          "slug": "danadar-jhola-gurr-2kg",
+          "title": "Danadar Jhola Gurr 2kg",
+          "price": 1450,
+          "originalPrice": 1600,
+          "discountBadge": "Save 9%",
+          "badges": [
+            "PRE ORDER"
+          ],
+          "image": "/media/productImages_EKYjx1796793913-light-2000x2000.jpg",
+          "categorySlug": "gurr"
+        },
+        {
+          "slug": "almond-1kg",
+          "title": "Almond 1kg",
+          "price": 1600,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_IvsiP1767095664.jpg",
+          "categorySlug": "gurr"
+        },
+        {
+          "slug": "kala-bhuna-masala-500gm",
+          "title": "Kala Bhuna Masala-500gm",
+          "price": 1500,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [
+            "Offered Items"
+          ],
+          "image": "/media/productImages_5e9Vi1787487618-light-1000x1000.jpg",
+          "categorySlug": "gurr"
+        },
+        {
+          "slug": "glarvest-organic-extra-virgin-olive-oil-500-ml",
+          "title": "Glarvest Organic Extra Virgin Olive Oil 500 ml",
+          "price": 1400,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [],
+          "image": "/media/productImages_Nl9C61789057275-light-1000x1000.jpg",
+          "categorySlug": "gurr"
+        },
+        {
+          "slug": "jhola-gurr-2kg",
+          "title": "Jhola Gurr 2kg",
+          "price": 1410,
+          "originalPrice": 1560,
+          "discountBadge": "Save 10%",
+          "badges": [
+            "PRE ORDER"
+          ],
+          "image": "/media/productImages_V4plp1796793951-light-4000x4000.jpg",
+          "categorySlug": "gurr"
+        },
+        {
+          "slug": "shahi-masala-500gm",
+          "title": "Shahi Masala 500gm",
+          "price": 1500,
+          "originalPrice": null,
+          "discountBadge": "",
+          "badges": [
+            "Offered Items"
+          ],
+          "image": "/media/productImages_BkJWy1787487812-light-1000x1000.jpg",
+          "categorySlug": "gurr"
+        }
+      ]
+    }
+  ],
+  "cartUpsells": [
+    {
+      "slug": "patali-gurr-2kg",
+      "title": "You May Also Like",
+      "price": 1550,
+      "originalPrice": null,
+      "discountBadge": "",
+      "badges": [],
+      "image": "/media/company_logo_qJaKf1768887846.png",
+      "categorySlug": "offer-zone"
+    }
+  ],
+  "combos": [
+    {
+      "slug": "patali-gurr-family-pack",
+      "href": "/combo/patali-gurr-family-pack",
+      "title": "Patali Danadar Combo Pack",
+      "price": 1450,
+      "originalPrice": 1650,
+      "saveBadge": "Save 12.1%",
+      "image": "/media/storage_combos_QxMlHe42G1cWaFo7KyEPFsrDwEGQrseeA3R59vav.jpg"
+    },
+    {
+      "slug": "patali-jhola-combo-pack",
+      "href": "/combo/patali-jhola-combo-pack",
+      "title": "Patali Jhola Combo Pack",
+      "price": 1430,
+      "originalPrice": 1630,
+      "saveBadge": "Save 12.3%",
+      "image": "/media/storage_combos_M5nFC4NoHgQJW4YSBboJm9C3c5tSrUXUC3nYjlM1.jpg"
+    },
+    {
+      "slug": "khejuri-gurr-special-combo-pack",
+      "href": "/combo/khejuri-gurr-special-combo-pack",
+      "title": "Khejuri Gurr Special Combo Pack",
+      "price": 2100,
+      "originalPrice": 2430,
+      "saveBadge": "Save 13.6%",
+      "image": "/media/storage_combos_6QMuIqQeyoJXXUnEzGVO8DApiHxAT52UvCXqQ9tx.jpg"
+    },
+    {
+      "slug": "patali-winter-combo-pack",
+      "href": "/combo/patali-winter-combo-pack",
+      "title": "Patali Winter Combo Pack",
+      "price": 1750,
+      "originalPrice": 1900,
+      "saveBadge": "Save 7.9%",
+      "image": "/media/storage_combos_tqMWZUy0jxcmJ1b0AWNo4VHP0mEJ4ENFXo0t1bNC.jpg"
+    },
+    {
+      "slug": "ghee-gurr-winter-combo-pack",
+      "href": "/combo/ghee-gurr-winter-combo-pack",
+      "title": "Ghee & Gurr Winter Combo Pack",
+      "price": 2600,
+      "originalPrice": 2900,
+      "saveBadge": "Save 10.3%",
+      "image": "/media/storage_combos_o7e59sGnTMwsL5YMmYeB61fMjwG3ABdLnBGdEOQQ.jpg"
+    },
+    {
+      "slug": "honey-patali-combo-pack",
+      "href": "/combo/honey-patali-combo-pack",
+      "title": "Honey & Patali Combo Pack",
+      "price": 2700,
+      "originalPrice": 2950,
+      "saveBadge": "Save 8.5%",
+      "image": "/media/storage_combos_jvrds31mSWotYZ1yoEnirSkm8SZFYm98BntmrW4E.jpg"
+    },
+    {
+      "slug": "danadar-jhola-winter-combo-pack",
+      "href": "/combo/danadar-jhola-winter-combo-pack",
+      "title": "Danadar Jhola Winter Combo Pack",
+      "price": 1600,
+      "originalPrice": 1800,
+      "saveBadge": "Save 11.1%",
+      "image": "/media/storage_combos_7PwkLRQmJ0eYQXpRPPHrM3mfISBe5EoEJwG9NQ2v.jpg"
+    },
+    {
+      "slug": "patali-gurr3-family-pack",
+      "href": "/combo/patali-gurr3-family-pack",
+      "title": "Patali Gurr Family Pack",
+      "price": 2250,
+      "originalPrice": 2550,
+      "saveBadge": "Save 11.8%",
+      "image": "/media/storage_combos_uTQyffQP1F5DeXPKm6FHAvUbJwCQfYqseF6vdCgu.jpg"
+    },
+    {
+      "slug": "jhola-gurr-family-pack",
+      "href": "/combo/jhola-gurr-family-pack",
+      "title": "Jhola Gurr Family Pack",
+      "price": 2040,
+      "originalPrice": 2340,
+      "saveBadge": "Save 12.8%",
+      "image": "/media/storage_combos_PMeybtj8PG8SYgZo409LHbwyOPKKA6y17rXilki2.jpg"
+    },
+    {
+      "slug": "danadar-gurr-family-pack",
+      "href": "/combo/danadar-gurr-family-pack",
+      "title": "Danadar Gurr Family Pack",
+      "price": 2100,
+      "originalPrice": 2400,
+      "saveBadge": "Save 12.5%",
+      "image": "/media/storage_combos_OvfGEZuANeZQ2RyStOtfrJknT2dJfvmxMtXymAOq.jpg"
+    }
+  ],
+  "midBanners": [
+    {
+      "href": "/collections/offer-zone",
+      "image": "/media/banner_KQlqd1788006502-4000x1039.jpeg"
+    },
+    {
+      "href": "/collections/offer-zone",
+      "image": "https://cdn.ghorerbazar.com/banner/nr4nq1788005117-1000x400.png"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Ahmod Al Kamran",
+      "role": "Student",
+      "quote": "আমি একজন ঘরের বাজারের নিয়মিত কাস্টমার। আমি শুধু ঘরের বাজার থেকে এই যে প্রোডাক্ট আনি এমন নয়। আমি অনেক জায়গা থেকে এই প্রোডাক্ট এনেছি। তবে আমার মতে এসব পেজ থেকে ঘরের বাজার সেরা।",
+      "avatar": "/media/testimonial_NgeCj1758183204.jpg"
+    },
+    {
+      "name": "Shahriar Khan Abir",
+      "role": "Service Holder",
+      "quote": "I don’t like ghee, but my father really loves it. So I bought some ghee for him. He said this ghee is the best he has ever had",
+      "avatar": "/media/testimonial_7XD7v1758183150.jpg"
+    },
+    {
+      "name": "Fariha Akter Tumpa",
+      "role": "Entrepreneur",
+      "quote": "এই অবিশ্বাসের জগতে আস্থাশীল একটি প্রতিষ্ঠান ঘরের বাজার।",
+      "avatar": "/media/testimonial_PZDyt1758183005.jpg"
+    },
+    {
+      "name": "Ayesha Khan",
+      "role": "Banker",
+      "quote": "২য় বার Ghorerbazar থেকে অর্ডার করলাম। আগের মতো এবারও দারুণ কোয়ালিটি আর দ্রুত ডেলিভারি পেয়েছি। একদম সন্তুষ্ট।",
+      "avatar": "/media/testimonial_0Jti61758182944.png"
+    },
+    {
+      "name": "Sultana Yesmin",
+      "role": "Housewife",
+      "quote": "Thanks Ghorerbazar for free Honeyraj. Of course, I got it for being a regular customer.",
+      "avatar": "/media/testimonial_3qPit1758182893.jpg"
+    }
+  ],
+  "cmsPages": [
+    {
+      "slug": "faq",
+      "title": "FAQs",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "FAQs"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "FAQs"
+        },
+        {
+          "tag": "h3",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "tag": "p",
+          "text": "To place an order, simply browse through our product listings, select the items you wish to purchase, and add them to your cart. Proceed to the checkout page, enter your shipping and payment information, and confirm your order. you can buy directly single product also."
+        },
+        {
+          "tag": "p",
+          "text": "We accept various payment methods, including credit cards, debit cards, and online payment services such as SSLCommerez. The available payment options will be displayed during the checkout process."
+        },
+        {
+          "tag": "p",
+          "text": "We typically process and ship orders within 1-2 business days. However, processing times may vary during peak seasons or promotional periods. Once your order is shipped, you will receive a shipping confirmation email with tracking information."
+        },
+        {
+          "tag": "p",
+          "text": "We offer a range of shipping options, including standard and expedited shipping. The delivery time will depend on your location, the selected shipping method, and other factors beyond our control. During the checkout process, you will be provided with estimated delivery times for each shipping option."
+        },
+        {
+          "tag": "p",
+          "text": "We have a flexible return policy. If you are not satisfied with your purchase, you may be eligible for a return within the specified return period. Please refer to our Return Policy for detailed information on the return process, eligibility criteria, and other important details."
+        }
+      ],
+      "plainText": "FAQs Home FAQs Frequently Asked Questions How can I place an order? To place an order, simply browse through our product listings, select the items you wish to purchase, and add them to your cart. Proceed to the checkout page, enter your shipping and payment information, and confirm your order. you can buy directly single product also. What payment methods do you accept? We accept various payment methods, including credit cards, debit cards, and online payment services such as SSLCommerez. The available payment options will be displayed during the checkout process. How long does it take to process and ship an order? We typically process and ship orders within 1-2 business days. However, processing times may vary during peak seasons or promotional periods. Once your order is shipped, you will receive a shipping confirmation email with tracking information. What are your shipping options and delivery times? We offer a range of shipping options, including standard and expedited shipping. The delivery time will depend on your location, the selected shipping method, and other factors beyond our control. During the checkout process, you will be provided with estimated delivery times for each shipping option. What is your return policy? We have a flexible return policy. If you are not satisfied with your purchase, you may be eligible for a return within the specified return period. Please refer to our Return Policy for detailed information on the return process, eligibility criteria, and other important details."
+    },
+    {
+      "slug": "about-us",
+      "title": "About Us",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "About Us"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "About Us"
+        },
+        {
+          "tag": "p",
+          "text": "GhorerBazar is Bangladesh’s trusted home for pure, organic, and wholesome food. We are committed to bringing nature’s best straight to your dining table, focusing on products that are safe, natural, and full of flavor. Founded with a vision to restore trust in what we eat, GhorerBazar began its journey to offer safe food products in Bangladesh. Recognizing a growing concern over food safety and chemical contamination, we set out to source foods from regions known for purity, adopt organic and traditional methods, and share them with households across the nation."
+        }
+      ],
+      "plainText": "About Us Home About Us GhorerBazar is Bangladesh’s trusted home for pure, organic, and wholesome food. We are committed to bringing nature’s best straight to your dining table, focusing on products that are safe, natural, and full of flavor. Founded with a vision to restore trust in what we eat, GhorerBazar began its journey to offer safe food products in Bangladesh. Recognizing a growing concern over food safety and chemical contamination, we set out to source foods from regions known for purity, adopt organic and traditional methods, and share them with households across the nation."
+    },
+    {
+      "slug": "cancellation",
+      "title": "Cancellation Policy",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "Cancellation Policy"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "Cancellation Policy"
+        },
+        {
+          "tag": "p",
+          "text": "At Ghorer Bazar, we understand that plans can change. Our cancellation policy is designed to be simple, fair, and aligned with standard ecommerce practices—making the process easy for our customers while ensuring smooth operations for our team."
+        },
+        {
+          "tag": "p",
+          "text": "When Can You Cancel an Order?"
+        },
+        {
+          "tag": "p",
+          "text": "You may cancel your order if:"
+        },
+        {
+          "tag": "p",
+          "text": "The order has not yet been processed or dispatched"
+        },
+        {
+          "tag": "p",
+          "text": "Your purchased item becomes unavailable or out of stock"
+        },
+        {
+          "tag": "p",
+          "text": "Once an order is dispatched, cancellation is no longer possible and will follow our Return/Exchange Policy instead."
+        },
+        {
+          "tag": "p",
+          "text": "How to Request a Cancellation?"
+        },
+        {
+          "tag": "p",
+          "text": "You can request cancellation through any of our support channels:"
+        },
+        {
+          "tag": "li",
+          "text": "WhatsApp"
+        },
+        {
+          "tag": "li",
+          "text": "Facebook Messenger"
+        },
+        {
+          "tag": "li",
+          "text": "Live Chat"
+        },
+        {
+          "tag": "li",
+          "text": "Phone Call"
+        },
+        {
+          "tag": "li",
+          "text": "Please provide your Order ID for quick handling."
+        },
+        {
+          "tag": "p",
+          "text": "Prepaid Order Cancellation"
+        },
+        {
+          "tag": "p",
+          "text": "If your prepaid order is eligible for cancellation:"
+        },
+        {
+          "tag": "p",
+          "text": "A full refund will be issued"
+        },
+        {
+          "tag": "p",
+          "text": "Refunds are processed through the original payment method (bKash, Nagad, Visa/MasterCard)"
+        },
+        {
+          "tag": "p",
+          "text": "COD Order Cancellation"
+        },
+        {
+          "tag": "p",
+          "text": "Cash-on-delivery (COD) orders can be canceled before dispatch without any charge."
+        },
+        {
+          "tag": "p",
+          "text": "Repeated last-minute cancellations may affect your future COD eligibility to maintain service quality."
+        },
+        {
+          "tag": "p",
+          "text": "Pre-Order Items"
+        },
+        {
+          "tag": "p",
+          "text": "Pre-orders require advance payment and are processed specially."
+        },
+        {
+          "tag": "p",
+          "text": "Pre-orders can only be canceled before the supplier confirmation stage"
+        },
+        {
+          "tag": "p",
+          "text": "Once confirmed or in transit from the supplier, pre-orders cannot be canceled unless delayed or unavailable"
+        },
+        {
+          "tag": "p",
+          "text": "Company Rights"
+        },
+        {
+          "tag": "p",
+          "text": "Ghorer Bazar reserves the right to cancel any order if:"
+        },
+        {
+          "tag": "p",
+          "text": "The item becomes unavailable"
+        },
+        {
+          "tag": "p",
+          "text": "The payment verification fails"
+        },
+        {
+          "tag": "p",
+          "text": "The order shows suspicious or fraudulent activity"
+        },
+        {
+          "tag": "p",
+          "text": "The delivery address is incorrect or unreachable"
+        },
+        {
+          "tag": "p",
+          "text": "In such cases, customers will receive a full refund where applicable."
+        },
+        {
+          "tag": "p",
+          "text": "Smooth, Transparent & Hassle-Free"
+        },
+        {
+          "tag": "p",
+          "text": "We aim to process all cancellation confirmations and refunds quickly to ensure a smooth customer experience. Our support team is always ready to assist you at every step."
+        },
+        {
+          "tag": "p",
+          "text": "Shop confidently with Ghorer Bazar — your convenience and trust are our priorities."
+        }
+      ],
+      "plainText": "Cancellation Policy Home Cancellation Policy At Ghorer Bazar, we understand that plans can change. Our cancellation policy is designed to be simple, fair, and aligned with standard ecommerce practices—making the process easy for our customers while ensuring smooth operations for our team. When Can You Cancel an Order? You may cancel your order if: The order has not yet been processed or dispatched Your purchased item becomes unavailable or out of stock Once an order is dispatched, cancellation is no longer possible and will follow our Return/Exchange Policy instead. How to Request a Cancellation? You can request cancellation through any of our support channels: WhatsApp Facebook Messenger Live Chat Phone Call Please provide your Order ID for quick handling. Prepaid Order Cancellation If your prepaid order is eligible for cancellation: A full refund will be issued Refunds are processed through the original payment method (bKash, Nagad, Visa/MasterCard) COD Order Cancellation Cash-on-delivery (COD) orders can be canceled before dispatch without any charge. Repeated last-minute cancellations may affect your future COD eligibility to maintain service quality. Pre-Order Items Pre-orders require advance payment and are processed specially. Pre-orders can only be canceled before the supplier confirmation stage Once confirmed or in transit from the supplier, pre-orders cannot be canceled unless delayed or unavailable Company Rights Ghorer Bazar reserves the right to cancel any order if: The item becomes unavailable The payment verification fails The order shows suspicious or fraudulent activity The delivery address is incorrect or unreachable In such cases, customers will receive a full refund where applicable. Smooth, Transparent & Hassle-Free We aim to process all cancellation confirmations and refunds quickly to ensure a smooth customer experience. Our support team is always ready to assist you at every step. Shop confidently with Ghorer Bazar — your convenience and trust are our priorities."
+    },
+    {
+      "slug": "careers",
+      "title": "Careers",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "Careers"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "Careers"
+        },
+        {
+          "tag": "p",
+          "text": "Join the GhorerBazar Team"
+        },
+        {
+          "tag": "p",
+          "text": "At GhorerBazar , we believe that a passionate team is the heart of meaningful growth. Our mission is simple — to make everyday shopping easier, smarter, and more reliable for every household. To achieve that, we rely on talented, dedicated individuals who bring fresh ideas, strong values, and a spirit of innovation."
+        },
+        {
+          "tag": "p",
+          "text": "We foster a work environment built on collaboration, respect, and continuous learning. Whether you're beginning your professional journey or looking to advance your career, GhorerBazar offers opportunities to grow, lead, and make an impact that truly matters."
+        },
+        {
+          "tag": "p",
+          "text": "Explore our current openings and discover how you can play a role in shaping the future of digital commerce in Bangladesh."
+        }
+      ],
+      "plainText": "Careers Home Careers Join the GhorerBazar Team At GhorerBazar , we believe that a passionate team is the heart of meaningful growth. Our mission is simple — to make everyday shopping easier, smarter, and more reliable for every household. To achieve that, we rely on talented, dedicated individuals who bring fresh ideas, strong values, and a spirit of innovation. We foster a work environment built on collaboration, respect, and continuous learning. Whether you're beginning your professional journey or looking to advance your career, GhorerBazar offers opportunities to grow, lead, and make an impact that truly matters. Explore our current openings and discover how you can play a role in shaping the future of digital commerce in Bangladesh."
+    },
+    {
+      "slug": "company-information",
+      "title": "Company Information",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "Company Information"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "Company Information"
+        },
+        {
+          "tag": "p",
+          "text": "Company Name: Ghorer Bazar"
+        },
+        {
+          "tag": "p",
+          "text": "Trade License No: TRAD/DSCC/031599/2021"
+        },
+        {
+          "tag": "p",
+          "text": "TIN Number: 798433536146"
+        },
+        {
+          "tag": "p",
+          "text": "BIN Number: 004688135-0202"
+        },
+        {
+          "tag": "p",
+          "text": "DBID No: 437361334"
+        }
+      ],
+      "plainText": "Company Information Home Company Information Company Name: Ghorer Bazar Trade License No: TRAD/DSCC/031599/2021 TIN Number: 798433536146 BIN Number: 004688135-0202 DBID No: 437361334"
+    },
+    {
+      "slug": "contact-us",
+      "title": "Contact us",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "Contact us"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "Contact us"
+        },
+        {
+          "tag": "p",
+          "text": "Our Customer Care Team is Always Here to Assist You."
+        },
+        {
+          "tag": "h6",
+          "text": "For any questions or issues related to orders, delivery, returns, refunds, or anything else, you can reach us through the following channels:"
+        },
+        {
+          "tag": "h6",
+          "text": "📞 Call: 09642922922 (24/7)"
+        },
+        {
+          "tag": "h6",
+          "text": "💬 WhatsApp: +8801321208940"
+        },
+        {
+          "tag": "h6",
+          "text": "📧 Email"
+        },
+        {
+          "tag": "h6",
+          "text": "General Contact: [email protected]"
+        },
+        {
+          "tag": "h6",
+          "text": "Support: [email protected]"
+        },
+        {
+          "tag": "h6",
+          "text": "🕒 Service Hours Available: 24/7"
+        },
+        {
+          "tag": "h6",
+          "text": "Our customer care team is always ready to provide fast and reliable support for any issue or inquiry you may have."
+        }
+      ],
+      "plainText": "Contact us Home Contact us Our Customer Care Team is Always Here to Assist You. For any questions or issues related to orders, delivery, returns, refunds, or anything else, you can reach us through the following channels: 📞 Call: 09642922922 (24/7) 💬 WhatsApp: +8801321208940 📧 Email General Contact: [email protected] Support: [email protected] 🕒 Service Hours Available: 24/7 Our customer care team is always ready to provide fast and reliable support for any issue or inquiry you may have. Our Customer Care Team is Always Here to Assist You. For any questions or issues related to orders, delivery, returns, refunds, or anything else, you can reach us through the following channels: 📞 Call: 09642922922 (24/7) 💬 WhatsApp: +8801321208940 📧 Email General Contact: [email protected] Support: [email protected] 🕒 Service Hours Available: 24/7 Our customer care team is always ready to provide fast and reliable support for any issue or inquiry you may have."
+    },
+    {
+      "slug": "exchange",
+      "title": "Exchange Policy",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "Exchange Policy"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "Exchange Policy"
+        },
+        {
+          "tag": "p",
+          "text": "At Ghorer Bazar, we want you to love what you buy. If something isn’t right, our exchange process is simple and customer-friendly."
+        },
+        {
+          "tag": "p",
+          "text": "When Can You Request an Exchange?"
+        },
+        {
+          "tag": "p",
+          "text": "You are eligible for an exchange if:"
+        },
+        {
+          "tag": "li",
+          "text": "You received a wrong, defective, or damaged product."
+        },
+        {
+          "tag": "li",
+          "text": "The weight, pack size, or variation you received does not match your order."
+        },
+        {
+          "tag": "li",
+          "text": "You report the issue within 2 days of receiving the product."
+        },
+        {
+          "tag": "p",
+          "text": "How to Request an Exchange?"
+        },
+        {
+          "tag": "p",
+          "text": "You can request an exchange easily through any of our support channels:"
+        },
+        {
+          "tag": "li",
+          "text": "WhatsApp"
+        },
+        {
+          "tag": "li",
+          "text": "Facebook Messenger"
+        },
+        {
+          "tag": "li",
+          "text": "Live Chat"
+        },
+        {
+          "tag": "li",
+          "text": "Phone Call"
+        },
+        {
+          "tag": "p",
+          "text": "Just share your Order ID, the issue, and (if required) a photo/video for quick verification."
+        },
+        {
+          "tag": "p",
+          "text": "Exchange Process:"
+        },
+        {
+          "tag": "p",
+          "text": "Once your request is approved:"
+        },
+        {
+          "tag": "li",
+          "text": "We will arrange to collect the incorrect item"
+        },
+        {
+          "tag": "li",
+          "text": "A replacement will be shipped as soon as the returned item is received or verified"
+        },
+        {
+          "tag": "li",
+          "text": "Our team will keep you updated throughout the entire process."
+        },
+        {
+          "tag": "p",
+          "text": "Conditions for Exchange:"
+        },
+        {
+          "tag": "p",
+          "text": "To be eligible for exchange:"
+        },
+        {
+          "tag": "p",
+          "text": "The product must be unused and in its original packaging"
+        },
+        {
+          "tag": "p",
+          "text": "All accessories, tags, and extras must be included"
+        },
+        {
+          "tag": "p",
+          "text": "Products damaged by customer misuse are not eligible for exchange"
+        },
+        {
+          "tag": "p",
+          "text": "Pre-Order & Special Items:"
+        },
+        {
+          "tag": "p",
+          "text": "Pre-order and special items can be exchanged only if they arrive damaged or defective."
+        },
+        {
+          "tag": "p",
+          "text": "Smooth & Hassle-Free Experience"
+        },
+        {
+          "tag": "p",
+          "text": "Our goal is to make your exchange process as fast and easy as possible."
+        },
+        {
+          "tag": "p",
+          "text": "If you need help at any step, our support team is always ready to assist."
+        },
+        {
+          "tag": "p",
+          "text": "Shop with confidence at Ghorer Bazar—we’re here to make sure you’re happy with every purchase."
+        }
+      ],
+      "plainText": "Exchange Policy Home Exchange Policy At Ghorer Bazar, we want you to love what you buy. If something isn’t right, our exchange process is simple and customer-friendly. When Can You Request an Exchange? You are eligible for an exchange if: You received a wrong, defective, or damaged product. The weight, pack size, or variation you received does not match your order. You report the issue within 2 days of receiving the product. How to Request an Exchange? You can request an exchange easily through any of our support channels: WhatsApp Facebook Messenger Live Chat Phone Call Just share your Order ID, the issue, and (if required) a photo/video for quick verification. Exchange Process: Once your request is approved: We will arrange to collect the incorrect item A replacement will be shipped as soon as the returned item is received or verified Our team will keep you updated throughout the entire process. Conditions for Exchange: To be eligible for exchange: The product must be unused and in its original packaging All accessories, tags, and extras must be included Products damaged by customer misuse are not eligible for exchange Pre-Order & Special Items: Pre-order and special items can be exchanged only if they arrive damaged or defective. Smooth & Hassle-Free Experience Our goal is to make your exchange process as fast and easy as possible. If you need help at any step, our support team is always ready to assist. Shop with confidence at Ghorer Bazar—we’re here to make sure you’re happy with every purchase."
+    },
+    {
+      "slug": "extra-discount",
+      "title": "Extra Discount",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "Extra Discount"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "Extra Discount"
+        }
+      ],
+      "plainText": "Extra Discount Home Extra Discount"
+    },
+    {
+      "slug": "ghorer-bazar-stories",
+      "title": "Ghorer Bazar Stories",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "Ghorer Bazar Stories"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "Ghorer Bazar Stories"
+        },
+        {
+          "tag": "p",
+          "text": "GhorerBazar is Bangladesh’s trusted home for pure, organic, and wholesome food. We are committed to bringing nature’s best straight to your dining table, focusing on products that are safe, natural, and full of flavor. Founded with a vision to restore trust in what we eat, GhorerBazar began its journey to offer safe food products in Bangladesh. Recognizing a growing concern over food safety and chemical contamination, we set out to source foods from regions known for purity, adopt organic and traditional methods, and share them with households across the nation."
+        }
+      ],
+      "plainText": "Ghorer Bazar Stories Home Ghorer Bazar Stories GhorerBazar is Bangladesh’s trusted home for pure, organic, and wholesome food. We are committed to bringing nature’s best straight to your dining table, focusing on products that are safe, natural, and full of flavor. Founded with a vision to restore trust in what we eat, GhorerBazar began its journey to offer safe food products in Bangladesh. Recognizing a growing concern over food safety and chemical contamination, we set out to source foods from regions known for purity, adopt organic and traditional methods, and share them with households across the nation."
+    },
+    {
+      "slug": "happy-return",
+      "title": "Happy Return",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "Happy Return"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "Happy Return"
+        },
+        {
+          "tag": "p",
+          "text": "At Ghorer Bazar, your satisfaction is our top priority. If something isn’t right, we’re here to help with a smooth and worry-free return process."
+        },
+        {
+          "tag": "p",
+          "text": "Easy Return Window:"
+        },
+        {
+          "tag": "p",
+          "text": "You can request a return within 3 days of receiving your order if the product is damaged, defective, or not as described."
+        },
+        {
+          "tag": "p",
+          "text": "Simple Return Process:"
+        },
+        {
+          "tag": "p",
+          "text": "Just contact us through WhatsApp, Facebook Messenger, Live Chat, or a quick phone call."
+        },
+        {
+          "tag": "p",
+          "text": "Share your Order ID, product issue, and (if needed) a photo or video for quick verification."
+        },
+        {
+          "tag": "p",
+          "text": "Replacement or Refund:"
+        },
+        {
+          "tag": "p",
+          "text": "Once your return is approved, you can choose:"
+        },
+        {
+          "tag": "p",
+          "text": "Replacement: Get a new product delivered to you."
+        },
+        {
+          "tag": "p",
+          "text": "Refund: Receive your money back through your original payment method (bKash/Nagad/Card)."
+        },
+        {
+          "tag": "p",
+          "text": "For COD orders, refunds are processed via mobile banking."
+        },
+        {
+          "tag": "p",
+          "text": "Conditions for Happy Return"
+        },
+        {
+          "tag": "p",
+          "text": "To qualify for a return:"
+        },
+        {
+          "tag": "li",
+          "text": "The product must be unused and in its original packaging."
+        },
+        {
+          "tag": "li",
+          "text": "All accessories, tags, and freebies should be included."
+        },
+        {
+          "tag": "li",
+          "text": "Returns are not accepted for items damaged due to customer misuse."
+        },
+        {
+          "tag": "p",
+          "text": "Pre-Order Items"
+        },
+        {
+          "tag": "p",
+          "text": "Pre-order items can be returned only if they are received in damaged or defective condition."
+        },
+        {
+          "tag": "p",
+          "text": "No Hassle, No Stress"
+        },
+        {
+          "tag": "p",
+          "text": "Our team is always ready to assist you throughout the return process to ensure a smooth and positive experience."
+        },
+        {
+          "tag": "p",
+          "text": "Your happiness means everything to us—shop with confidence at Ghorer Bazar."
+        }
+      ],
+      "plainText": "Happy Return Home Happy Return At Ghorer Bazar, your satisfaction is our top priority. If something isn’t right, we’re here to help with a smooth and worry-free return process. Easy Return Window: You can request a return within 3 days of receiving your order if the product is damaged, defective, or not as described. Simple Return Process: Just contact us through WhatsApp, Facebook Messenger, Live Chat, or a quick phone call. Share your Order ID, product issue, and (if needed) a photo or video for quick verification. Replacement or Refund: Once your return is approved, you can choose: Replacement: Get a new product delivered to you. Refund: Receive your money back through your original payment method (bKash/Nagad/Card). For COD orders, refunds are processed via mobile banking. Conditions for Happy Return To qualify for a return: The product must be unused and in its original packaging. All accessories, tags, and freebies should be included. Returns are not accepted for items damaged due to customer misuse. Pre-Order Items Pre-order items can be returned only if they are received in damaged or defective condition. No Hassle, No Stress Our team is always ready to assist you throughout the return process to ensure a smooth and positive experience. Your happiness means everything to us—shop with confidence at Ghorer Bazar."
+    },
+    {
+      "slug": "how-to-order",
+      "title": "How to Order",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "How to Order"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "How to Order"
+        },
+        {
+          "tag": "p",
+          "text": "Ordering from Ghorer Bazar is simple and flexible. Choose the method that’s most convenient for you:"
+        },
+        {
+          "tag": "p",
+          "text": "Order Through Website"
+        },
+        {
+          "tag": "p",
+          "text": "Browse products, add items to your cart, and complete checkout in just a few steps."
+        },
+        {
+          "tag": "p",
+          "text": "Order via WhatsApp"
+        },
+        {
+          "tag": "p",
+          "text": "Send us your product list or screenshots on WhatsApp—our team will confirm your order instantly. WhatsApp: +8801321208940"
+        },
+        {
+          "tag": "p",
+          "text": "Order on Facebook"
+        },
+        {
+          "tag": "p",
+          "text": "Message us directly on our Facebook page to place an order or ask for product details."
+        },
+        {
+          "tag": "p",
+          "text": "Order by Phone Call"
+        },
+        {
+          "tag": "p",
+          "text": "Prefer talking to a person? Call our customer support team and place your order verbally."
+        },
+        {
+          "tag": "p",
+          "text": "Hotline: 09642 922 922."
+        },
+        {
+          "tag": "p",
+          "text": "Order Through Live Chat"
+        },
+        {
+          "tag": "p",
+          "text": "Use the live chat on our website to connect with our support agents and order instantly."
+        }
+      ],
+      "plainText": "How to Order Home How to Order Ordering from Ghorer Bazar is simple and flexible. Choose the method that’s most convenient for you: Order Through Website Browse products, add items to your cart, and complete checkout in just a few steps. Order via WhatsApp Send us your product list or screenshots on WhatsApp—our team will confirm your order instantly. WhatsApp: +8801321208940 Order on Facebook Message us directly on our Facebook page to place an order or ask for product details. Order by Phone Call Prefer talking to a person? Call our customer support team and place your order verbally. Hotline: 09642 922 922. Order Through Live Chat Use the live chat on our website to connect with our support agents and order instantly."
+    },
+    {
+      "slug": "payment",
+      "title": "Payment Policy",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "Payment Policy"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "Payment Policy"
+        },
+        {
+          "tag": "p",
+          "text": "We offer flexible and secure payment options to make your shopping smooth and convenient:"
+        },
+        {
+          "tag": "p",
+          "text": "Pre-Payment Options"
+        },
+        {
+          "tag": "p",
+          "text": "• Visa/MasterCard"
+        },
+        {
+          "tag": "p",
+          "text": "• bKash"
+        },
+        {
+          "tag": "p",
+          "text": "• Nagad"
+        },
+        {
+          "tag": "p",
+          "text": "Cash on Delivery (COD)"
+        },
+        {
+          "tag": "p",
+          "text": "Pay in cash when your order arrives at your doorstep."
+        },
+        {
+          "tag": "p",
+          "text": "(COD may not apply to certain pre-order items.)"
+        },
+        {
+          "tag": "p",
+          "text": "Partial Payment"
+        },
+        {
+          "tag": "p",
+          "text": "Pay a portion of the amount in advance and the rest upon delivery—perfect for high-value items."
+        },
+        {
+          "tag": "p",
+          "text": "Pre-Order Policy"
+        },
+        {
+          "tag": "p",
+          "text": "For pre-order items, pre-payment is required to confirm your booking."
+        },
+        {
+          "tag": "p",
+          "text": "Choose the payment method that works best for you—your convenience is our priority."
+        }
+      ],
+      "plainText": "Payment Policy Home Payment Policy We offer flexible and secure payment options to make your shopping smooth and convenient: Pre-Payment Options • Visa/MasterCard • bKash • Nagad Cash on Delivery (COD) Pay in cash when your order arrives at your doorstep. (COD may not apply to certain pre-order items.) Partial Payment Pay a portion of the amount in advance and the rest upon delivery—perfect for high-value items. Pre-Order Policy For pre-order items, pre-payment is required to confirm your booking. Choose the payment method that works best for you—your convenience is our priority."
+    },
+    {
+      "slug": "pre-order",
+      "title": "Pre-Order",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "Pre-Order"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "Pre-Order"
+        },
+        {
+          "tag": "p",
+          "text": "At Ghorer Bazar, our Pre-Order service lets you secure upcoming or high-demand products before they arrive in stock. We aim to make the process clear, convenient, and reliable for all customers."
+        },
+        {
+          "tag": "p",
+          "text": "What Is a Pre-Order?"
+        },
+        {
+          "tag": "p",
+          "text": "A Pre-Order allows you to purchase products before they are available in our warehouse. This ensures you don’t miss out on limited or newly released items."
+        },
+        {
+          "tag": "p",
+          "text": "Advance Payment Required"
+        },
+        {
+          "tag": "p",
+          "text": "To confirm a Pre-Order, pre-payment is mandatory."
+        },
+        {
+          "tag": "p",
+          "text": "Accepted payment methods:"
+        },
+        {
+          "tag": "p",
+          "text": "Visa / MasterCard"
+        },
+        {
+          "tag": "p",
+          "text": "bKash"
+        },
+        {
+          "tag": "p",
+          "text": "Nagad"
+        },
+        {
+          "tag": "p",
+          "text": "This helps us secure your product from our suppliers and maintain order priority."
+        },
+        {
+          "tag": "p",
+          "text": "Estimated Delivery Time"
+        },
+        {
+          "tag": "p",
+          "text": "Each Pre-Order product includes an estimated arrival and delivery timeline."
+        },
+        {
+          "tag": "p",
+          "text": "Please note: Timelines may vary depending on supplier availability, import process, or logistics delays."
+        },
+        {
+          "tag": "p",
+          "text": "Any unexpected delay will be communicated to you promptly."
+        },
+        {
+          "tag": "p",
+          "text": "Cancellation of Pre-Orders"
+        },
+        {
+          "tag": "p",
+          "text": "You may cancel a Pre-Order before the supplier confirmation stage."
+        },
+        {
+          "tag": "p",
+          "text": "After supplier confirmation, cancellation may not be possible unless the item becomes:"
+        },
+        {
+          "tag": "li",
+          "text": "Unavailable"
+        },
+        {
+          "tag": "li",
+          "text": "Excessively delayed, or"
+        },
+        {
+          "tag": "li",
+          "text": "Discontinued by the supplier"
+        },
+        {
+          "tag": "li",
+          "text": "In such cases, a full refund will be issued."
+        },
+        {
+          "tag": "p",
+          "text": "Refunds for Pre-Orders"
+        },
+        {
+          "tag": "p",
+          "text": "If a Pre-Order must be canceled by either the customer (where eligible) or Ghorer Bazar due to supply issues, you will receive a full refund through your original payment method."
+        },
+        {
+          "tag": "p",
+          "text": "Exchange & Return of Pre-Order Items:"
+        },
+        {
+          "tag": "p",
+          "text": "Pre-order items are eligible for exchange or return only if:"
+        },
+        {
+          "tag": "p",
+          "text": "The product arrives damaged, defective, or not as described"
+        },
+        {
+          "tag": "p",
+          "text": "Change-of-mind returns are not accepted for Pre-Orders due to supplier and reservation commitments."
+        },
+        {
+          "tag": "p",
+          "text": "Customer Support for Pre-Orders"
+        },
+        {
+          "tag": "p",
+          "text": "Our team is available through WhatsApp, Facebook Messenger, Live Chat, and Phone Call to help you with updates, delivery status, or any Pre-Order related questions."
+        },
+        {
+          "tag": "p",
+          "text": "Transparent & Hassle-Free Experience"
+        },
+        {
+          "tag": "p",
+          "text": "We aim to keep every customer informed with accurate timelines and updates to ensure a smooth, trustworthy Pre-Order experience."
+        },
+        {
+          "tag": "p",
+          "text": "Secure your favorite products early with Ghorer Bazar Pre-Order Service — reliable, transparent, and customer-focused."
+        }
+      ],
+      "plainText": "Pre-Order Home Pre-Order At Ghorer Bazar, our Pre-Order service lets you secure upcoming or high-demand products before they arrive in stock. We aim to make the process clear, convenient, and reliable for all customers. What Is a Pre-Order? A Pre-Order allows you to purchase products before they are available in our warehouse. This ensures you don’t miss out on limited or newly released items. Advance Payment Required To confirm a Pre-Order, pre-payment is mandatory. Accepted payment methods: Visa / MasterCard bKash Nagad This helps us secure your product from our suppliers and maintain order priority. Estimated Delivery Time Each Pre-Order product includes an estimated arrival and delivery timeline. Please note: Timelines may vary depending on supplier availability, import process, or logistics delays. Any unexpected delay will be communicated to you promptly. Cancellation of Pre-Orders You may cancel a Pre-Order before the supplier confirmation stage. After supplier confirmation, cancellation may not be possible unless the item becomes: Unavailable Excessively delayed, or Discontinued by the supplier In such cases, a full refund will be issued. Refunds for Pre-Orders If a Pre-Order must be canceled by either the customer (where eligible) or Ghorer Bazar due to supply issues, you will receive a full refund through your original payment method. Exchange & Return of Pre-Order Items: Pre-order items are eligible for exchange or return only if: The product arrives damaged, defective, or not as described Change-of-mind returns are not accepted for Pre-Orders due to supplier and reservation commitments. Customer Support for Pre-Orders Our team is available through WhatsApp, Facebook Messenger, Live Chat, and Phone Call to help you with updates, delivery status, or any Pre-Order related questions. Transparent & Hassle-Free Experience We aim to keep every customer informed with accurate timelines and updates to ensure a smooth, trustworthy Pre-Order experience. Secure your favorite products early with Ghorer Bazar Pre-Order Service — reliable, transparent, and customer-focused."
+    },
+    {
+      "slug": "privacy-policy",
+      "title": "Privacy Policy",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "Privacy Policy"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "Privacy Policy"
+        },
+        {
+          "tag": "p",
+          "text": "Privacy Policy"
+        },
+        {
+          "tag": "p",
+          "text": "Last Updated: 29.10.2025"
+        },
+        {
+          "tag": "p",
+          "text": "At GhorerBazar, we value your trust and are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your personal information when you visit or make a purchase from www.ghorerbazar.com (the “Website”)."
+        },
+        {
+          "tag": "p",
+          "text": "By accessing or using our Website, you agree to the terms described in this Privacy Policy. If you do not agree, please do not use the Website."
+        },
+        {
+          "tag": "p",
+          "text": "Scope and Purpose"
+        },
+        {
+          "tag": "p",
+          "text": "This Privacy Policy applies to all users of our Website, including customers, visitors, and registered account holders. We collect and use your personal information to:"
+        },
+        {
+          "tag": "p",
+          "text": "Process orders and deliver products."
+        },
+        {
+          "tag": "p",
+          "text": "Communicate order updates, offers, and service information."
+        },
+        {
+          "tag": "p",
+          "text": "Improve user experience and website functionality."
+        },
+        {
+          "tag": "p",
+          "text": "Comply with legal obligations under the Consumer Rights Protection Act, 2009, and Digital Security Act, 2018 of Bangladesh."
+        },
+        {
+          "tag": "p",
+          "text": "Information We Collect"
+        },
+        {
+          "tag": "p",
+          "text": "A. Information You Provide Directly"
+        },
+        {
+          "tag": "p",
+          "text": "When you interact with GhorerBazar, we may collect:"
+        },
+        {
+          "tag": "p",
+          "text": "Personal Information: Full name, phone number, email address, shipping/billing address."
+        },
+        {
+          "tag": "p",
+          "text": "Account Information: Username, password, and preferences."
+        },
+        {
+          "tag": "p",
+          "text": "Payment Information: Mobile financial service (MFS) details, debit/credit card data (processed securely via third-party payment gateways)."
+        },
+        {
+          "tag": "p",
+          "text": "Communications: Messages or feedback submitted through our contact forms or customer service channels."
+        },
+        {
+          "tag": "p",
+          "text": "B. Information Collected Automatically"
+        },
+        {
+          "tag": "p",
+          "text": "When you browse our website, we may collect:"
+        },
+        {
+          "tag": "p",
+          "text": "Device information: IP address, browser type, operating system."
+        },
+        {
+          "tag": "p",
+          "text": "Usage data: Pages visited, time spent, and referring URLs."
+        },
+        {
+          "tag": "p",
+          "text": "Cookies and tracking technologies: Used to personalize your experience and remember your preferences (see Section 6)."
+        },
+        {
+          "tag": "p",
+          "text": "C. Information from Third Parties"
+        },
+        {
+          "tag": "p",
+          "text": "We may receive limited information from:"
+        },
+        {
+          "tag": "p",
+          "text": "Payment service providers (to confirm transactions)."
+        },
+        {
+          "tag": "p",
+          "text": "Delivery partners (for order tracking and confirmation)."
+        },
+        {
+          "tag": "p",
+          "text": "Marketing or analytics tools (to improve our advertising and service performance)."
+        },
+        {
+          "tag": "p",
+          "text": "How We Use Your Information"
+        },
+        {
+          "tag": "p",
+          "text": "Your information is used for the following purposes:"
+        },
+        {
+          "tag": "p",
+          "text": "Order Processing: To confirm, fulfill, and deliver your purchases."
+        },
+        {
+          "tag": "p",
+          "text": "Customer Support: To respond to your inquiries and resolve issues."
+        },
+        {
+          "tag": "p",
+          "text": "Marketing Communication: To send you promotions, newsletters, or updates (you can opt out anytime)."
+        },
+        {
+          "tag": "p",
+          "text": "Website Improvement: To enhance usability, speed, and security."
+        },
+        {
+          "tag": "p",
+          "text": "Legal Compliance: To comply with laws, respond to lawful requests, or prevent fraud."
+        },
+        {
+          "tag": "p",
+          "text": "We never sell, rent, or share your personal information with unauthorized third parties."
+        },
+        {
+          "tag": "p",
+          "text": "Sharing and Disclosure"
+        },
+        {
+          "tag": "p",
+          "text": "We may share your data only with trusted entities necessary to provide our services:"
+        },
+        {
+          "tag": "p",
+          "text": "Delivery Partners: For order delivery and tracking."
+        },
+        {
+          "tag": "p",
+          "text": "Payment Processors: To securely process online transactions."
+        },
+        {
+          "tag": "p",
+          "text": "IT and Support Providers: For website hosting, maintenance, and analytics."
+        },
+        {
+          "tag": "p",
+          "text": "Law Enforcement: When required by law or court order under Bangladeshi regulations."
+        },
+        {
+          "tag": "p",
+          "text": "All partners are contractually obligated to maintain data confidentiality and use information only for the agreed purposes."
+        },
+        {
+          "tag": "p",
+          "text": "Data Retention"
+        },
+        {
+          "tag": "p",
+          "text": "We retain your personal data only as long as necessary to fulfill the purposes outlined in this policy or as required by Bangladeshi law."
+        },
+        {
+          "tag": "p",
+          "text": "After that, information is securely deleted or anonymized."
+        },
+        {
+          "tag": "p",
+          "text": "If you wish to close your account or request deletion of your data, please contact our support team (see Section 10)."
+        },
+        {
+          "tag": "p",
+          "text": "Cookies and Tracking Technologies"
+        },
+        {
+          "tag": "p",
+          "text": "Cookies are small files stored on your device to enhance browsing experience."
+        },
+        {
+          "tag": "p",
+          "text": "We use cookies for:"
+        },
+        {
+          "tag": "p",
+          "text": "Remembering user login details."
+        },
+        {
+          "tag": "p",
+          "text": "Analyzing website traffic and performance."
+        },
+        {
+          "tag": "p",
+          "text": "Personalizing content and offers."
+        },
+        {
+          "tag": "p",
+          "text": "You can control or delete cookies through your browser settings, but some website features may not function properly if you disable them."
+        },
+        {
+          "tag": "p",
+          "text": "Data Security"
+        },
+        {
+          "tag": "p",
+          "text": "We implement appropriate technical and organizational measures to protect your data from unauthorized access, loss, misuse, or disclosure, including:"
+        },
+        {
+          "tag": "p",
+          "text": "SSL (Secure Socket Layer) encryption."
+        },
+        {
+          "tag": "p",
+          "text": "Secure payment gateways (SSLCommerz, bKash, Nagad, Rocket, etc.)."
+        },
+        {
+          "tag": "p",
+          "text": "Regular system audits and restricted access to sensitive data."
+        },
+        {
+          "tag": "p",
+          "text": "However, please note that no method of electronic transmission is 100% secure, and we cannot guarantee absolute protection."
+        },
+        {
+          "tag": "p",
+          "text": "Your Rights"
+        },
+        {
+          "tag": "p",
+          "text": "Under Bangladeshi law, you have the following rights:"
+        },
+        {
+          "tag": "p",
+          "text": "Access: You can request a copy of your personal data held by us."
+        },
+        {
+          "tag": "p",
+          "text": "Correction: You can request updates or corrections to inaccurate data."
+        },
+        {
+          "tag": "p",
+          "text": "Deletion: You can request deletion of your data (subject to legal or transactional requirements)."
+        },
+        {
+          "tag": "p",
+          "text": "Opt-out: You can unsubscribe from promotional communications at any time."
+        },
+        {
+          "tag": "p",
+          "text": "To exercise these rights, please contact our Data Protection Officer (see Section 10)."
+        },
+        {
+          "tag": "p",
+          "text": "Children’s Privacy"
+        },
+        {
+          "tag": "p",
+          "text": "Our website is not intended for individuals under 18 years of age."
+        },
+        {
+          "tag": "p",
+          "text": "We do not knowingly collect personal data from minors. If we become aware that a child has provided information, we will delete it immediately."
+        },
+        {
+          "tag": "p",
+          "text": "Contact Information"
+        },
+        {
+          "tag": "p",
+          "text": "If you have any questions, complaints, or requests regarding this Privacy Policy, please contact:"
+        },
+        {
+          "tag": "p",
+          "text": "📧 Email: [email protected]"
+        },
+        {
+          "tag": "p",
+          "text": "📞 Phone: +880 1332-561291"
+        },
+        {
+          "tag": "p",
+          "text": "🏢 Address: Rampura, Dhaka, Bangladesh"
+        },
+        {
+          "tag": "p",
+          "text": "Changes to This Policy"
+        },
+        {
+          "tag": "p",
+          "text": "GhorerBazar reserves the right to update or modify this Privacy Policy at any time."
+        },
+        {
+          "tag": "p",
+          "text": "Changes will be effective immediately upon posting on our website. We encourage you to review this page periodically for updates."
+        },
+        {
+          "tag": "p",
+          "text": "✅ Legal Compliance Reference:"
+        },
+        {
+          "tag": "p",
+          "text": "This Privacy Policy is prepared in accordance with:"
+        },
+        {
+          "tag": "p",
+          "text": "The Digital Security Act, 2018 (Bangladesh)"
+        },
+        {
+          "tag": "p",
+          "text": "The Consumer Rights Protection Act, 2009 (Bangladesh)"
+        },
+        {
+          "tag": "p",
+          "text": "ICT Act, 2006"
+        },
+        {
+          "tag": "p",
+          "text": "Applicable provisions under the Bangladesh e-Commerce Guidelines, 2021."
+        }
+      ],
+      "plainText": "Privacy Policy Home Privacy Policy Privacy Policy Last Updated: 29.10.2025 At GhorerBazar, we value your trust and are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your personal information when you visit or make a purchase from www.ghorerbazar.com (the “Website”). By accessing or using our Website, you agree to the terms described in this Privacy Policy. If you do not agree, please do not use the Website. Scope and Purpose This Privacy Policy applies to all users of our Website, including customers, visitors, and registered account holders. We collect and use your personal information to: Process orders and deliver products. Communicate order updates, offers, and service information. Improve user experience and website functionality. Comply with legal obligations under the Consumer Rights Protection Act, 2009, and Digital Security Act, 2018 of Bangladesh. Information We Collect A. Information You Provide Directly When you interact with GhorerBazar, we may collect: Personal Information: Full name, phone number, email address, shipping/billing address. Account Information: Username, password, and preferences. Payment Information: Mobile financial service (MFS) details, debit/credit card data (processed securely via third-party payment gateways). Communications: Messages or feedback submitted through our contact forms or customer service channels. B. Information Collected Automatically When you browse our website, we may collect: Device information: IP address, browser type, operating system. Usage data: Pages visited, time spent, and referring URLs. Cookies and tracking technologies: Used to personalize your experience and remember your preferences (see Section 6). C. Information from Third Parties We may receive limited information from: Payment service providers (to confirm transactions). Delivery partners (for order tracking and confirmation). Marketing or analytics tools (to improve our advertising and service performance). How We Use Your Information Your information is used for the following purposes: Order Processing: To confirm, fulfill, and deliver your purchases. Customer Support: To respond to your inquiries and resolve issues. Marketing Communication: To send you promotions, newsletters, or updates (you can opt out anytime). Website Improvement: To enhance usability, speed, and security. Legal Compliance: To comply with laws, respond to lawful requests, or prevent fraud. We never sell, rent, or share your personal information with unauthorized third parties. Sharing and Disclosure We may share your data only with trusted entities necessary to provide our services: Delivery Partners: For order delivery and tracking. Payment Processors: To securely process online transactions. IT and Support Providers: For website hosting, maintenance, and analytics. Law Enforcement: When required by law or court order under Bangladeshi regulations. All partners are contractually obligated to maintain data confidentiality and use information only for the agreed purposes. Data Retention We retain your personal data only as long as necessary to fulfill the purposes outlined in this policy or as required by Bangladeshi law. After that, information is securely deleted or anonymized. If you wish to close your account or request deletion of your data, please contact our support team (see Section 10). Cookies and Tracking Technologies Cookies are small files stored on your device to enhance browsing experience. We use cookies for: Remembering user login details. Analyzing website traffic and performance. Personalizing content and offers. You can control or delete cookies through your browser settings, but some website features may not function properly if you disable them. Data Security We implement appropriate technical and organizational measures to protect your data from unauthorized access, loss, misuse, or disclosure, including: SSL (Secure Socket Layer) encryption. Secure payment gateways (SSLCommerz, bKash, Nagad, Rocket, etc.). Regular system audits and restricted access to sensitive data. However, please note that no method of electronic transmission is 100% secure, and we cannot guarantee absolute protection. Your Rights Under Bangladeshi law, you have the following rights: Access: You can request a copy of your personal data held by us. Correction: You can request updates or corrections to inaccurate data. Deletion: You can request deletion of your data (subject to legal or transactional requirements). Opt-out: You can unsubscribe from promotional communications at any time. To exercise these rights, please contact our Data Protection Officer (see Section 10). Children’s Privacy Our website is not intended for individuals under 18 years of age. We do not knowingly collect personal data from minors. If we become aware that a child has provided information, we will delete it immediately. Contact Information If you have any questions, complaints, or requests regarding this Privacy Policy, please contact: 📧 Email: [email protected] 📞 Phone: +880 1332-561291 🏢 Address: Rampura, Dhaka, Bangladesh Changes to This Policy GhorerBazar reserves the right to update or modify this Privacy Policy at any time. Changes will be effective immediately upon posting on our website. We encourage you to review this page periodically for updates. ✅ Legal Compliance Reference: This Privacy Policy is prepared in accordance with: The Digital Security Act, 2018 (Bangladesh) The Consumer Rights Protection Act, 2009 (Bangladesh) ICT Act, 2006 Applicable provisions under the Bangladesh e-Commerce Guidelines, 2021."
+    },
+    {
+      "slug": "refund-policy",
+      "title": "Refund Policy",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "Refund Policy"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "Refund Policy"
+        },
+        {
+          "tag": "p",
+          "text": "At Ghorer Bazar, we want you to shop with confidence. If your order needs to be refunded, we make the process simple, quick, and hassle-free."
+        },
+        {
+          "tag": "p",
+          "text": "When am I eligible for a refund?"
+        },
+        {
+          "tag": "p",
+          "text": "You may request a refund if:"
+        },
+        {
+          "tag": "p",
+          "text": "You received a damaged, defective, or wrong product"
+        },
+        {
+          "tag": "p",
+          "text": "The product is out of stock after your payment"
+        },
+        {
+          "tag": "p",
+          "text": "A return request has been approved under our Happy Return Policy"
+        },
+        {
+          "tag": "p",
+          "text": "How do I request a refund?"
+        },
+        {
+          "tag": "p",
+          "text": "Just contact us through:"
+        },
+        {
+          "tag": "li",
+          "text": "WhatsApp"
+        },
+        {
+          "tag": "li",
+          "text": "Facebook Messenger"
+        },
+        {
+          "tag": "li",
+          "text": "Live Chat"
+        },
+        {
+          "tag": "li",
+          "text": "Phone Call"
+        },
+        {
+          "tag": "p",
+          "text": "Share your Order ID and your issue. Our support team will verify and start the refund process instantly."
+        },
+        {
+          "tag": "p",
+          "text": "Refund Methods:"
+        },
+        {
+          "tag": "p",
+          "text": "Refunds are issued through the original payment method:"
+        },
+        {
+          "tag": "li",
+          "text": "bKash"
+        },
+        {
+          "tag": "li",
+          "text": "Nagad"
+        },
+        {
+          "tag": "li",
+          "text": "Visa/MasterCard"
+        },
+        {
+          "tag": "li",
+          "text": "For Cash on Delivery (COD) orders, refunds are sent through bKash or Nagad."
+        },
+        {
+          "tag": "p",
+          "text": "Refund Time frame:"
+        },
+        {
+          "tag": "p",
+          "text": "Once approved, refunds are typically processed within:"
+        },
+        {
+          "tag": "p",
+          "text": "1–3 working days for mobile banking"
+        },
+        {
+          "tag": "p",
+          "text": "7–15 working days for card payments (bank processing time may vary)"
+        },
+        {
+          "tag": "p",
+          "text": "Partial Refunds"
+        },
+        {
+          "tag": "p",
+          "text": "If only part of your order qualifies for a refund, we will refund the amount for that specific item."
+        },
+        {
+          "tag": "p",
+          "text": "No Hidden Deductions"
+        },
+        {
+          "tag": "p",
+          "text": "You will receive the full eligible refund amount unless additional charges apply due to customer-caused damage or missing items."
+        },
+        {
+          "tag": "p",
+          "text": "We’re Here to Help"
+        },
+        {
+          "tag": "p",
+          "text": "Our support team is always ready to guide you throughout the refund process to make it smooth and stress-free."
+        },
+        {
+          "tag": "p",
+          "text": "Your trust matters to us—shop confidently with Ghorer Bazar knowing you’re protected."
+        }
+      ],
+      "plainText": "Refund Policy Home Refund Policy At Ghorer Bazar, we want you to shop with confidence. If your order needs to be refunded, we make the process simple, quick, and hassle-free. When am I eligible for a refund? You may request a refund if: You received a damaged, defective, or wrong product The product is out of stock after your payment A return request has been approved under our Happy Return Policy How do I request a refund? Just contact us through: WhatsApp Facebook Messenger Live Chat Phone Call Share your Order ID and your issue. Our support team will verify and start the refund process instantly. Refund Methods: Refunds are issued through the original payment method: bKash Nagad Visa/MasterCard For Cash on Delivery (COD) orders, refunds are sent through bKash or Nagad. Refund Time frame: Once approved, refunds are typically processed within: 1–3 working days for mobile banking 7–15 working days for card payments (bank processing time may vary) Partial Refunds If only part of your order qualifies for a refund, we will refund the amount for that specific item. No Hidden Deductions You will receive the full eligible refund amount unless additional charges apply due to customer-caused damage or missing items. We’re Here to Help Our support team is always ready to guide you throughout the refund process to make it smooth and stress-free. Your trust matters to us—shop confidently with Ghorer Bazar knowing you’re protected."
+    },
+    {
+      "slug": "support-center",
+      "title": "Support Center",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "Support Center"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "Support Center"
+        },
+        {
+          "tag": "p",
+          "text": "Need help? Reach out to our customer care team."
+        },
+        {
+          "tag": "p",
+          "text": "Phone: 09642 922 922 (24/7)"
+        },
+        {
+          "tag": "p",
+          "text": "Email: [email protected]"
+        },
+        {
+          "tag": "p",
+          "text": "Live Chat: Available (24/7)"
+        },
+        {
+          "tag": "p",
+          "text": "WhatsApp: +8801321208940"
+        },
+        {
+          "tag": "p",
+          "text": "Help & FAQs"
+        },
+        {
+          "tag": "p",
+          "text": "Find answers to common questions about ordering, delivery, returns, and more."
+        },
+        {
+          "tag": "p",
+          "text": "Order Tracking"
+        },
+        {
+          "tag": "p",
+          "text": "Check the status of your order anytime using your order ID or phone number."
+        },
+        {
+          "tag": "p",
+          "text": "Shipping & Delivery"
+        },
+        {
+          "tag": "p",
+          "text": "Learn about delivery timelines, shipping fees, and available locations."
+        },
+        {
+          "tag": "p",
+          "text": "Return & Refund Policy"
+        },
+        {
+          "tag": "p",
+          "text": "Understand how to initiate returns and how refunds are processed."
+        },
+        {
+          "tag": "p",
+          "text": "Payment Information"
+        },
+        {
+          "tag": "p",
+          "text": "See available payment methods, including cash on delivery, cards, and mobile payments."
+        }
+      ],
+      "plainText": "Support Center Home Support Center Need help? Reach out to our customer care team. Phone: 09642 922 922 (24/7) Email: [email protected] Live Chat: Available (24/7) WhatsApp: +8801321208940 Help & FAQs Find answers to common questions about ordering, delivery, returns, and more. Order Tracking Check the status of your order anytime using your order ID or phone number. Shipping & Delivery Learn about delivery timelines, shipping fees, and available locations. Return & Refund Policy Understand how to initiate returns and how refunds are processed. Payment Information See available payment methods, including cash on delivery, cards, and mobile payments."
+    },
+    {
+      "slug": "terms-conditions-2",
+      "title": "Terms & Conditions",
+      "paragraphs": [
+        {
+          "tag": "h1",
+          "text": "Terms & Conditions"
+        },
+        {
+          "tag": "li",
+          "text": "Home"
+        },
+        {
+          "tag": "li",
+          "text": "Terms & Conditions"
+        },
+        {
+          "tag": "p",
+          "text": "Terms and Conditions"
+        },
+        {
+          "tag": "p",
+          "text": "(Last Updated: 29.10.2025)"
+        },
+        {
+          "tag": "p",
+          "text": "Welcome to GhorerBazar (the “Website”), operated by Ghorer Bazar Limited (“we,” “our,” or “us”). By accessing or using this website, you agree to comply with and be bound by the following Terms and Conditions. Please read them carefully before using our services."
+        },
+        {
+          "tag": "p",
+          "text": "If you do not agree with any part of these Terms, you must not use our website or services."
+        },
+        {
+          "tag": "p",
+          "text": "Definitions:"
+        },
+        {
+          "tag": "li",
+          "text": "Customer/User/You: Any individual or entity visiting, using, or purchasing from GhorerBazar."
+        },
+        {
+          "tag": "li",
+          "text": "Products: All food and grocery items offered for sale on our website."
+        },
+        {
+          "tag": "li",
+          "text": "Website: www.ghorerbazar.com or any of its subdomains or mobile applications."
+        },
+        {
+          "tag": "li",
+          "text": "Order: A purchase request placed by a customer via the website."
+        },
+        {
+          "tag": "p",
+          "text": "Eligibility"
+        },
+        {
+          "tag": "p",
+          "text": "You must be at least 18 years old and capable of entering into a legally binding agreement under the laws of Bangladesh to use our website and make purchases. By using this website, you represent that you meet this requirement."
+        },
+        {
+          "tag": "p",
+          "text": "Account Registration"
+        },
+        {
+          "tag": "li",
+          "text": "You may need to create an account to place orders."
+        },
+        {
+          "tag": "li",
+          "text": "You are responsible for maintaining the confidentiality of your account information and password."
+        },
+        {
+          "tag": "li",
+          "text": "GhorerBazar reserves the right to suspend or terminate any account suspected of fraudulent or unlawful activity."
+        },
+        {
+          "tag": "p",
+          "text": "Product Information"
+        },
+        {
+          "tag": "p",
+          "text": "GhorerBazar strives to ensure that all product information, descriptions, and prices are accurate."
+        },
+        {
+          "tag": "p",
+          "text": "However, minor variations may occur due to differences in packaging, seasonal availability, or human error."
+        },
+        {
+          "tag": "p",
+          "text": "We reserve the right to correct any inaccuracies or update product details without prior notice."
+        },
+        {
+          "tag": "p",
+          "text": "Pricing and Payment"
+        },
+        {
+          "tag": "p",
+          "text": "All prices are listed in Bangladeshi Taka (BDT) and include applicable Value Added Tax (VAT) unless stated otherwise."
+        },
+        {
+          "tag": "p",
+          "text": "We accept online payments through secure gateways and Cash on Delivery (COD) where available."
+        },
+        {
+          "tag": "p",
+          "text": "GhorerBazar reserves the right to cancel any order if payment is not received or verified."
+        },
+        {
+          "tag": "p",
+          "text": "Order Confirmation and Cancellation"
+        },
+        {
+          "tag": "p",
+          "text": "Upon placing an order, you will receive an acknowledgment email."
+        },
+        {
+          "tag": "p",
+          "text": "Your order is confirmed once payment is received (for prepaid orders) or once it is dispatched (for COD)."
+        },
+        {
+          "tag": "p",
+          "text": "GhorerBazar reserves the right to cancel any order due to unavailability of products, pricing errors, or fraudulent activity."
+        },
+        {
+          "tag": "p",
+          "text": "Customers may cancel an order before it is dispatched by contacting customer service."
+        },
+        {
+          "tag": "p",
+          "text": "Delivery Policy"
+        },
+        {
+          "tag": "li",
+          "text": "We deliver across whole areas in Bangladesh."
+        },
+        {
+          "tag": "li",
+          "text": "Delivery times may vary depending on location, product availability, and logistics."
+        },
+        {
+          "tag": "li",
+          "text": "Any estimated delivery time is approximate and not guaranteed."
+        },
+        {
+          "tag": "li",
+          "text": "Customers must provide accurate delivery addresses. GhorerBazar will not be responsible for delivery failures due to incorrect information."
+        },
+        {
+          "tag": "p",
+          "text": "Return and Refund Policy"
+        },
+        {
+          "tag": "li",
+          "text": "We accept returns for damaged, defective, or wrong products only."
+        },
+        {
+          "tag": "li",
+          "text": "Customers must notify us within 24 hours of receiving such items."
+        },
+        {
+          "tag": "li",
+          "text": "Refunds or replacements will be processed after verification."
+        },
+        {
+          "tag": "li",
+          "text": "Perishable goods and opened items are not eligible for return unless proven defective."
+        },
+        {
+          "tag": "li",
+          "text": "Refunds will be issued through the original payment method within 7–10 business days."
+        },
+        {
+          "tag": "p",
+          "text": "Use of Website"
+        },
+        {
+          "tag": "p",
+          "text": "You agree not to misuse the website or engage in fraudulent, abusive, or illegal activities."
+        },
+        {
+          "tag": "p",
+          "text": "You must not attempt to hack, modify, or disrupt our website or servers."
+        },
+        {
+          "tag": "p",
+          "text": "Content on this website, including text, images, and logos, is the property of GhorerBazar and may not be used without permission."
+        },
+        {
+          "tag": "p",
+          "text": "Privacy Policy"
+        },
+        {
+          "tag": "p",
+          "text": "Your personal data is collected and processed in accordance with the Digital Security Act 2018, Consumer Rights Protection Act 2009, and other applicable laws of Bangladesh."
+        },
+        {
+          "tag": "p",
+          "text": "Please review our [Privacy Policy] for more information on how we handle your data."
+        },
+        {
+          "tag": "p",
+          "text": "Limitation of Liability"
+        },
+        {
+          "tag": "p",
+          "text": "GhorerBazar shall not be liable for any indirect, incidental, or consequential damages resulting from the use or inability to use our website or products."
+        },
+        {
+          "tag": "p",
+          "text": "Our total liability for any claim shall not exceed the amount paid for the product in question."
+        },
+        {
+          "tag": "p",
+          "text": "Intellectual Property"
+        },
+        {
+          "tag": "p",
+          "text": "All content on this website — including logos, brand names, product images, and text — is protected under copyright and trademark laws of Bangladesh. Unauthorized use may result in legal action."
+        },
+        {
+          "tag": "p",
+          "text": "Force Majeure"
+        },
+        {
+          "tag": "p",
+          "text": "GhorerBazar shall not be held liable for any failure to perform due to circumstances beyond our control, including but not limited to natural disasters, political unrest, strikes, or technical failures."
+        },
+        {
+          "tag": "p",
+          "text": "Governing Law and Jurisdiction"
+        },
+        {
+          "tag": "p",
+          "text": "These Terms shall be governed by and construed in accordance with the laws of the People’s Republic of Bangladesh."
+        },
+        {
+          "tag": "p",
+          "text": "Any disputes shall be subject to the exclusive jurisdiction of the courts located in Dhaka, Bangladesh."
+        },
+        {
+          "tag": "p",
+          "text": "Changes to Terms"
+        },
+        {
+          "tag": "p",
+          "text": "GhorerBazar reserves the right to modify or update these Terms and Conditions at any time. Changes will be effective immediately upon posting on the website. Continued use of the website constitutes acceptance of the revised terms."
+        },
+        {
+          "tag": "p",
+          "text": "Contact Us"
+        },
+        {
+          "tag": "p",
+          "text": "For any queries or concerns regarding these Terms and Conditions, please contact:"
+        },
+        {
+          "tag": "p",
+          "text": "📧 Email: [email protected]"
+        },
+        {
+          "tag": "p",
+          "text": "📞 Phone: 09642 922 922"
+        },
+        {
+          "tag": "p",
+          "text": "🏢 Address: Bansaree, Rampura, Dhaka, Bangladesh"
+        }
+      ],
+      "plainText": "Terms & Conditions Home Terms & Conditions Terms and Conditions (Last Updated: 29.10.2025) Welcome to GhorerBazar (the “Website”), operated by Ghorer Bazar Limited (“we,” “our,” or “us”). By accessing or using this website, you agree to comply with and be bound by the following Terms and Conditions. Please read them carefully before using our services. If you do not agree with any part of these Terms, you must not use our website or services. Definitions: Customer/User/You: Any individual or entity visiting, using, or purchasing from GhorerBazar. Products: All food and grocery items offered for sale on our website. Website: www.ghorerbazar.com or any of its subdomains or mobile applications. Order: A purchase request placed by a customer via the website. Eligibility You must be at least 18 years old and capable of entering into a legally binding agreement under the laws of Bangladesh to use our website and make purchases. By using this website, you represent that you meet this requirement. Account Registration You may need to create an account to place orders. You are responsible for maintaining the confidentiality of your account information and password. GhorerBazar reserves the right to suspend or terminate any account suspected of fraudulent or unlawful activity. Product Information GhorerBazar strives to ensure that all product information, descriptions, and prices are accurate. However, minor variations may occur due to differences in packaging, seasonal availability, or human error. We reserve the right to correct any inaccuracies or update product details without prior notice. Pricing and Payment All prices are listed in Bangladeshi Taka (BDT) and include applicable Value Added Tax (VAT) unless stated otherwise. We accept online payments through secure gateways and Cash on Delivery (COD) where available. GhorerBazar reserves the right to cancel any order if payment is not received or verified. Order Confirmation and Cancellation Upon placing an order, you will receive an acknowledgment email. Your order is confirmed once payment is received (for prepaid orders) or once it is dispatched (for COD). GhorerBazar reserves the right to cancel any order due to unavailability of products, pricing errors, or fraudulent activity. Customers may cancel an order before it is dispatched by contacting customer service. Delivery Policy We deliver across whole areas in Bangladesh. Delivery times may vary depending on location, product availability, and logistics. Any estimated delivery time is approximate and not guaranteed. Customers must provide accurate delivery addresses. GhorerBazar will not be responsible for delivery failures due to incorrect information. Return and Refund Policy We accept returns for damaged, defective, or wrong products only. Customers must notify us within 24 hours of receiving such items. Refunds or replacements will be processed after verification. Perishable goods and opened items are not eligible for return unless proven defective. Refunds will be issued through the original payment method within 7–10 business days. Use of Website You agree not to misuse the website or engage in fraudulent, abusive, or illegal activities. You must not attempt to hack, modify, or disrupt our website or servers. Content on this website, including text, images, and logos, is the property of GhorerBazar and may not be used without permission. Privacy Policy Your personal data is collected and processed in accordance with the Digital Security Act 2018, Consumer Rights Protection Act 2009, and other applicable laws of Bangladesh. Please review our [Privacy Policy] for more information on how we handle your data. Limitation of Liability GhorerBazar shall not be liable for any indirect, incidental, or consequential damages resulting from the use or inability to use our website or products. Our total liability for any claim shall not exceed the amount paid for the product in question. Intellectual Property All content on this website — including logos, brand names, product images, and text — is protected under copyright and trademark laws of Bangladesh. Unauthorized use may result in legal action. Force Majeure GhorerBazar shall not be held liable for any failure to perform due to circumstances beyond our control, including but not limited to natural disasters, political unrest, strikes, or technical failures. Governing Law and Jurisdiction These Terms shall be governed by and construed in accordance with the laws of the People’s Republic of Bangladesh. Any disputes shall be subject to the exclusive jurisdiction of the courts located in Dhaka, Bangladesh. Changes to Terms GhorerBazar reserves the right to modify or update these Terms and Conditions at any time. Changes will be effective immediately upon posting on the website. Continued use of the website constitutes acceptance of the revised terms. Contact Us For any queries or concerns regarding these Terms and Conditions, please contact: 📧 Email: [email protected] 📞 Phone: 09642 922 922 🏢 Address: Bansaree, Rampura, Dhaka, Bangladesh"
+    }
+  ]
+}
